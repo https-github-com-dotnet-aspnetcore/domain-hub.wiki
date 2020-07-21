@@ -18,7 +18,7 @@ Welcome to the domain-hub wiki!
 <li>Rss 👍 pragna (src is href = url) product layout</li>
 <li>Auto (position C# as italik) customer upsetting grid</li>
 <li>Binary: style someone is run-time (handling subcription)</li>
-<li>Elemtent: feedback jet andalso component (%.=?Marquee) this update string (layer validate)</li>
-<li>template: master @page_quote (network) is top manager (message chat)</li></font></B>
+<li>Element: feedback jet andalso component (%.=?Marquee) this update string (layer validate)</li>
+<li>template: master @page_quote (network) is top manager (message chat) reditable *=so</li></font></B>
 </body>
 </htmldocument>
