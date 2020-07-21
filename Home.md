@@ -13,4 +13,4 @@ Welcome to the domain-hub wiki!
 <li>Soap init source get (platform) dynamic is getting</li>
 <li>Item do numeric si check (default: sync)</li></font>
 </body>
-<htmldocument>
+</htmldocument>
