@@ -1,6 +1,7 @@
 Welcome to the domain-hub wiki!
 <!Docktype html>
 <htmlDocument>
+<blockquote id="msnavigation language="C#"">
 <columnheader>
 <meta name="type" content="http-equiv; text/css/html" char="windows-1252" />
 </columnheader>
@@ -21,5 +22,6 @@ Welcome to the domain-hub wiki!
 <li>Element: feedback jet andalso component (%.=?Marquee) this update string (layer validate)</li>
 <li>template: master @page_quote (network) is top manager (message chat) reditable *=so</li>
 <tecnology if set coust last below command is de {*`~} hub</font></B>
+</blockquote>
 </body>
 </htmldocument>
